@@ -45,9 +45,6 @@ a{color:inherit;}
 .masthead{
   border-bottom:3px solid var(--line);
   padding:14px 20px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
   font-family:'Oswald',sans-serif;
   letter-spacing:.12em;
   font-size:12px;
@@ -56,11 +53,54 @@ a{color:inherit;}
   top:0;
   z-index:50;
 }
+.masthead-row{display:flex;justify-content:space-between;align-items:center;}
 .masthead .shop{font-weight:600;}
 .masthead .issue{color:var(--ink-soft);}
 @media (max-width:600px){
   .masthead{font-size:10px;padding:10px 14px;}
 }
+
+/* ---------- global filter status bar (inside sticky masthead) ---------- */
+.filter-bar{
+  display:none;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:10px;
+  padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.filter-bar.show{display:flex;}
+.filter-bar-label{font-size:10px;color:var(--ink-soft);letter-spacing:.08em;flex-shrink:0;}
+.filter-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.filter-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--cherry);
+  color:var(--paper);
+  border:none;
+  padding:5px 9px 5px 11px;
+  font-family:'Oswald',sans-serif;
+  font-size:10.5px;
+  letter-spacing:.03em;
+  cursor:pointer;
+}
+.filter-pill:hover{background:var(--amber-deep);}
+.filter-pill .x{font-size:13px;line-height:1;}
+.filter-bar-clear{
+  margin-left:auto;
+  font-family:'Oswald',sans-serif;
+  font-size:10.5px;
+  letter-spacing:.06em;
+  background:none;
+  border:1px solid var(--ink);
+  padding:6px 12px;
+  cursor:pointer;
+  color:var(--ink);
+  flex-shrink:0;
+}
+.filter-bar-clear:hover{background:var(--ink);color:var(--paper);}
 
 /* ---------- hero ---------- */
 .hero{
@@ -475,8 +515,15 @@ footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
 <body>
 
 <div class="masthead">
-  <span class="shop">DREAMCRAFT &amp; BIGBOSS</span>
-  <span class="issue">NAIRE GIFT ISSUE — VOL. 01</span>
+  <div class="masthead-row">
+    <span class="shop">DREAMCRAFT &amp; BIGBOSS</span>
+    <span class="issue">NAIRE GIFT ISSUE — VOL. 01</span>
+  </div>
+  <div class="filter-bar" id="filterBar">
+    <span class="filter-bar-label">絞り込み中</span>
+    <div class="filter-pills" id="filterPills"></div>
+    <button class="filter-bar-clear" id="filterBarClear">すべて解除</button>
+  </div>
 </div>
 
 <header class="hero">
@@ -754,7 +801,51 @@ __CATALOG_JSON__
     });
     renderGrid('sakeGrid', sakeFiltered);
     renderGrid('zakkaGrid', zakkaFiltered);
+    updateFilterBar();
   }
+
+  /* ---------------- global filter status bar ---------------- */
+  function makePill(label, onRemove){
+    var p = document.createElement('button');
+    p.className='filter-pill';
+    p.innerHTML = '<span>'+label+'</span><span class="x">×</span>';
+    p.addEventListener('click', onRemove);
+    return p;
+  }
+  function updateFilterBar(){
+    var bar = document.getElementById('filterBar');
+    var pills = document.getElementById('filterPills');
+    pills.innerHTML = '';
+    var any = false;
+    if(activeOccasion){
+      any = true;
+      pills.appendChild(makePill(activeOccasion.label, function(){
+        activeOccasion = null; renderTocState(); applyFilters();
+      }));
+    }
+    if(activeSakeType){
+      any = true;
+      pills.appendChild(makePill('お酒: '+activeSakeType, function(){
+        activeSakeType = null; refreshChipActive(sakeChipEl, null); applyFilters();
+      }));
+    }
+    if(activeZakkaType){
+      any = true;
+      pills.appendChild(makePill('雑貨: '+(zakkaTypeLabels[activeZakkaType]||activeZakkaType), function(){
+        activeZakkaType = null; refreshChipActive(zakkaChipEl, null); applyFilters();
+      }));
+    }
+    bar.classList.toggle('show', any);
+  }
+  document.getElementById('filterBarClear').addEventListener('click', function(){
+    activeOccasion = null;
+    activeSakeType = null;
+    activeZakkaType = null;
+    renderTocState();
+    refreshChipActive(sakeChipEl, null);
+    refreshChipActive(zakkaChipEl, null);
+    applyFilters();
+  });
 
   renderTocState();
   applyFilters();
