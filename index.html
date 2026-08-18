@@ -7,7 +7,7 @@
 <meta name="description" content="ドリームクラフト＆ビッグボスの名入れギフト特集。お酒を中心に、名前を贈るという楽しさを編集したギフトカタログです。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F2ECDE;
@@ -39,7 +39,6 @@ body{
 img{max-width:100%;display:block;}
 a{color:inherit;}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px;}
-.serif{font-family:'Shippori Mincho B1',serif;}
 .mono{font-family:'Oswald',sans-serif;letter-spacing:.08em;}
 
 /* ---------- masthead bar ---------- */
@@ -73,6 +72,59 @@ a{color:inherit;}
     radial-gradient(circle at 10% 85%, rgba(31,59,44,.14), transparent 40%),
     var(--paper);
 }
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:40px;
+  align-items:center;
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+}
+.hero-photo{
+  position:relative;
+  aspect-ratio:4/5;
+  border:1.5px solid var(--line);
+  background:var(--card);
+  overflow:hidden;
+  transform:rotate(1.2deg);
+  box-shadow:6px 6px 0 var(--ink);
+}
+.hero-photo img{
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center;
+  position:relative;
+  z-index:2;
+}
+.hero-photo img:not([src])+.hero-photo-placeholder,
+.hero-photo img.is-missing{display:none;}
+.hero-photo-placeholder{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  text-align:center;
+  background:
+    repeating-linear-gradient(45deg, var(--paper-warm), var(--paper-warm) 10px, var(--card) 10px, var(--card) 20px);
+  color:var(--ink-soft);
+  z-index:1;
+}
+.hero-photo-placeholder span{
+  font-size:12px;
+  border:1.5px solid var(--ink-soft);
+  padding:5px 12px;
+  letter-spacing:.16em;
+}
+.hero-photo-placeholder p{
+  font-size:12px;
+  line-height:1.7;
+  margin:0;
+  max-width:200px;
+}
 .hero-kicker{
   font-family:'Oswald',sans-serif;
   font-size:12px;
@@ -82,8 +134,8 @@ a{color:inherit;}
   margin-bottom:18px;
 }
 .hero h1{
-  font-family:'Shippori Mincho B1',serif;
-  font-weight:800;
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  font-weight:900;
   font-size:clamp(38px,8vw,84px);
   line-height:1.16;
   margin:0 0 28px;
@@ -121,7 +173,7 @@ a{color:inherit;}
   margin:0 0 30px;
 }
 .lede-quotes p{
-  font-family:'Shippori Mincho B1',serif;
+  font-family:'Zen Kaku Gothic New',sans-serif;
   font-size:clamp(16px,2.4vw,20px);
   font-weight:600;
   margin:0;
@@ -165,7 +217,7 @@ a{color:inherit;}
   gap:10px;
 }
 .toc-head h2{
-  font-family:'Shippori Mincho B1',serif;
+  font-family:'Zen Kaku Gothic New',sans-serif;
   font-size:clamp(22px,3.4vw,32px);
   margin:0;
   font-weight:700;
@@ -243,8 +295,8 @@ a{color:inherit;}
   flex-wrap:wrap;
 }
 .feature-num{
-  font-family:'Shippori Mincho B1',serif;
-  font-weight:800;
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  font-weight:900;
   font-size:clamp(48px,9vw,96px);
   line-height:.8;
   color:var(--paper-warm);
@@ -262,7 +314,7 @@ a{color:inherit;}
   margin-bottom:8px;
 }
 .feature-headtext h2{
-  font-family:'Shippori Mincho B1',serif;
+  font-family:'Zen Kaku Gothic New',sans-serif;
   font-size:clamp(26px,4.2vw,44px);
   margin:0 0 14px;
   font-weight:700;
@@ -325,7 +377,7 @@ a{color:inherit;}
 .card .imgwrap img{width:100%;height:100%;object-fit:contain;object-position:center;padding:10px;}
 .card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1;}
 .card .name{
-  font-family:'Shippori Mincho B1',serif;
+  font-family:'Zen Kaku Gothic New',sans-serif;
   font-weight:700;
   font-size:15px;
   line-height:1.5;
@@ -363,25 +415,6 @@ a{color:inherit;}
   font-size:13px;
 }
 
-/* note card - editorial aside inside grid */
-.note-card{
-  grid-column:span 2;
-  border:1.5px dashed var(--cherry);
-  background:transparent;
-  display:flex;
-  align-items:center;
-  padding:20px;
-}
-.note-card p{
-  font-family:'Shippori Mincho B1',serif;
-  font-size:clamp(14px,2vw,17px);
-  font-weight:600;
-  color:var(--cherry);
-  margin:0;
-  line-height:1.6;
-}
-@media (max-width:520px){ .note-card{grid-column:span 1;} }
-
 .empty-msg{
   grid-column:1/-1;
   text-align:center;
@@ -400,7 +433,7 @@ footer{
 }
 footer .wrap{display:flex;flex-direction:column;gap:14px;}
 footer .shopname{
-  font-family:'Shippori Mincho B1',serif;
+  font-family:'Zen Kaku Gothic New',sans-serif;
   font-size:20px;
   font-weight:700;
 }
@@ -449,20 +482,35 @@ footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
 <header class="hero">
   <div class="wrap" style="position:relative;">
     <div class="hero-stamp">SINCE<br>THE FIRST<br>NAME<br>TAG</div>
-    <p class="hero-kicker">PERSONALIZED GIFT CATALOGUE — SAKE &amp; SMALL GOODS</p>
-    <h1>贈りものに、<br>名前を<span class="accent">ひとつ</span>。</h1>
-    <div class="lede-quotes">
-      <p>「何を贈ろう？」</p>
-      <p>「この人には、これが似合う気がする。」</p>
-      <p>「名前が入ると、ちょっとだけ特別になる。」</p>
-    </div>
-    <div class="hero-body">
-      <p>誕生日に、還暦に、退職の日に。父の日、母の日、結婚のお祝いに。開店の日にも、お世話になった人にも、推しや仲間へのプレゼントにも。名前をひとつ添えるだけで、贈りものは少しだけ特別になる。ドリームクラフト＆ビッグボスの名入れギフトを、お酒好きの目線で選び直しました。</p>
-    </div>
-    <div class="hero-meta">
-      <div><b id="metaCount">66</b> ITEMS CURATED</div>
-      <div>FEATURE 01 — <b>お酒</b></div>
-      <div>FEATURE 02 — <b>名入れ雑貨</b></div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="hero-kicker">PERSONALIZED GIFT CATALOGUE — SAKE &amp; SMALL GOODS</p>
+        <h1>贈りものに、<br>名前を<span class="accent">ひとつ</span>。</h1>
+        <div class="lede-quotes">
+          <p>「何を贈ろう？」</p>
+          <p>「この人には、これが似合う気がする。」</p>
+          <p>「名前が入ると、ちょっとだけ特別になる。」</p>
+        </div>
+        <div class="hero-body">
+          <p>誕生日に、還暦に、退職の日に。父の日、母の日、結婚のお祝いに。開店の日にも、お世話になった人にも、推しや仲間へのプレゼントにも。名前をひとつ添えるだけで、贈りものは少しだけ特別になる。ドリームクラフト＆ビッグボスの名入れギフトを、お酒好きの目線で選び直しました。</p>
+        </div>
+        <div class="hero-meta">
+          <div><b id="metaCount">66</b> ITEMS CURATED</div>
+          <div>FEATURE 01 — <b>お酒</b></div>
+          <div>FEATURE 02 — <b>名入れ雑貨</b></div>
+        </div>
+      </div>
+      <!-- ▼差し替え: FV写真。images/fv-pc.jpg (横長 or 縦長どちらも可、目安1000×1200) を用意して
+           このファイル名で images/ フォルダに置くだけで自動的に表示されます。
+           未設置の間は下のプレースホルダーが表示されます。 -->
+      <div class="hero-photo">
+        <img src="images/fv-pc.jpg" alt="" id="heroPhotoImg">
+        <div class="hero-photo-placeholder" id="heroPhotoPlaceholder">
+          <span class="mono">PHOTO</span>
+          <p>ここに写真が入ります<br>（images/fv-pc.jpg を差し替え）</p>
+        </div>
+      </div>
+      <!-- ▲差し替え -->
     </div>
   </div>
 </header>
@@ -526,6 +574,20 @@ footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
 </script>
 <script>
 (function(){
+  /* FV photo: show the placeholder until images/fv-pc.jpg actually exists */
+  var heroImg = document.getElementById('heroPhotoImg');
+  var heroPlaceholder = document.getElementById('heroPhotoPlaceholder');
+  if(heroImg){
+    var handleLoad = function(){ heroPlaceholder.style.display='none'; };
+    var handleError = function(){ heroImg.style.display='none'; };
+    if(heroImg.complete){
+      if(heroImg.naturalWidth>0){ handleLoad(); } else { handleError(); }
+    } else {
+      heroImg.addEventListener('load', handleLoad);
+      heroImg.addEventListener('error', handleError);
+    }
+  }
+
   var DATA = JSON.parse(document.getElementById('catalog-data').textContent);
   var sake = DATA.filter(function(p){return p.src==='sake';});
   var zakka = DATA.filter(function(p){return p.src==='zakka';});
@@ -662,34 +724,15 @@ footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
     });
   }
 
-  var NOTES_SAKE = [
-    {after:1, text:'名前を彫っても、味は変わらない。それでも、少しだけ特別な酔い心地になる。'},
-    {after:14, text:'表彰状、感謝状、指名手配書。ラベルのデザインだけで、贈る理由は何通りにも増える。'}
-  ];
-  var NOTES_ZAKKA = [
-    {after:9, text:'本物そっくりナンバープレートに、本物の名前を刻む。少しシュールで、本人はいちばん喜ぶ。'},
-    {after:20, text:'甲虫にも、蝶にも、名前をつけてみる。理由はなくていい。'}
-  ];
-
-  function renderGrid(containerId, items, notes){
+  function renderGrid(containerId, items){
     var el = document.getElementById(containerId);
     el.innerHTML='';
     if(items.length===0){
       el.innerHTML = '<div class="empty-msg">この条件に合う商品は見つかりませんでした。絞り込みを変えてみてください。</div>';
       return;
     }
-    items.forEach(function(p, idx){
+    items.forEach(function(p){
       el.insertAdjacentHTML('beforeend', cardHTML(p));
-    });
-    // insert notes at fixed positions (only when unfiltered-ish length allows)
-    notes.forEach(function(n){
-      if(items.length > n.after){
-        var noteEl = document.createElement('div');
-        noteEl.className='note-card';
-        noteEl.innerHTML='<p>'+n.text+'</p>';
-        var children = el.children;
-        if(children[n.after]) el.insertBefore(noteEl, children[n.after]);
-      }
     });
   }
 
@@ -709,8 +752,8 @@ footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
       if(activeZakkaType && (p.zakkaTypes||[]).indexOf(activeZakkaType)===-1) return false;
       return true;
     });
-    renderGrid('sakeGrid', sakeFiltered, NOTES_SAKE);
-    renderGrid('zakkaGrid', zakkaFiltered, NOTES_ZAKKA);
+    renderGrid('sakeGrid', sakeFiltered);
+    renderGrid('zakkaGrid', zakkaFiltered);
   }
 
   renderTocState();

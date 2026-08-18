@@ -19,6 +19,15 @@
 - `scripts/build_site_json.py` — `catalog_final.json` + `overrides.py` から `catalog_site.json`（ページ用の最終データ）を生成。
 - `scripts/build.py` — `index_template.html` + `catalog_site.json` → `index.html` を組み立てる。
 
+## FV写真を差し替える
+
+現在ヘッダー(FV)は写真なしのプレースホルダー表示です。写真が決まったら：
+
+1. 写真を `images/fv-pc.jpg` という名前で保存する（推奨: 縦横比4:5、1000×1250px前後。正方形〜縦長ならトリミングなしで綺麗に収まります）。
+2. それだけでOK（HTML側の変更は不要。ファイルが存在すれば自動的にプレースホルダーから切り替わります）。
+3. スマホとPCで写真を出し分けたい場合は `index_template.html` の `<!-- ▼差し替え -->` 〜 `<!-- ▲差し替え -->` の間に
+   `<picture>` タグでブレークポイント分岐を追加し、`scripts/build.py` を実行して `index.html` を再生成してください。
+
 ## 商品データを更新する手順
 
 1. 対象カテゴリページ（上記2URL、必要ならページネーション `?p=2` `?p=3` も）を
