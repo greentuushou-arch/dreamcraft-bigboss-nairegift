@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>名入れギフト特集 | DREAMCRAFT & BIGBOSS</title>
+<meta name="description" content="ドリームクラフト＆ビッグボスの名入れギフト特集。お酒を中心に、名前を贈るという楽しさを編集したギフトカタログです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2ECDE;
+  --paper-warm:#EAE0C9;
+  --ink:#211A13;
+  --ink-soft:#4A4038;
+  --amber:#C8571C;
+  --amber-deep:#9B3F12;
+  --bottle:#1F3B2C;
+  --bottle-deep:#14281E;
+  --cherry:#C31C43;
+  --mustard:#E3A83A;
+  --line:#211A13;
+  --card:#FBF7EC;
+  --shadow:0 2px 0 var(--ink);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  font-weight:400;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;}
+.serif{font-family:'Shippori Mincho B1',serif;}
+.mono{font-family:'Oswald',sans-serif;letter-spacing:.08em;}
+
+/* ---------- masthead bar ---------- */
+.masthead{
+  border-bottom:3px solid var(--line);
+  padding:14px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-family:'Oswald',sans-serif;
+  letter-spacing:.12em;
+  font-size:12px;
+  background:var(--paper);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+.masthead .shop{font-weight:600;}
+.masthead .issue{color:var(--ink-soft);}
+@media (max-width:600px){
+  .masthead{font-size:10px;padding:10px 14px;}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  padding:64px 20px 40px;
+  position:relative;
+  border-bottom:3px solid var(--line);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(200,87,28,.16), transparent 42%),
+    radial-gradient(circle at 10% 85%, rgba(31,59,44,.14), transparent 40%),
+    var(--paper);
+}
+.hero-kicker{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  letter-spacing:.22em;
+  color:var(--amber-deep);
+  font-weight:600;
+  margin-bottom:18px;
+}
+.hero h1{
+  font-family:'Shippori Mincho B1',serif;
+  font-weight:800;
+  font-size:clamp(38px,8vw,84px);
+  line-height:1.16;
+  margin:0 0 28px;
+  letter-spacing:.01em;
+}
+.hero h1 .accent{color:var(--amber);}
+.hero-stamp{
+  position:absolute;
+  top:56px;
+  right:6%;
+  width:118px;
+  height:118px;
+  border:2.5px solid var(--cherry);
+  border-radius:50%;
+  color:var(--cherry);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-family:'Oswald',sans-serif;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.08em;
+  transform:rotate(14deg);
+  line-height:1.35;
+  padding:8px;
+}
+@media (max-width:820px){ .hero-stamp{ display:none; } }
+
+.lede-quotes{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  max-width:640px;
+  margin:0 0 30px;
+}
+.lede-quotes p{
+  font-family:'Shippori Mincho B1',serif;
+  font-size:clamp(16px,2.4vw,20px);
+  font-weight:600;
+  margin:0;
+}
+.lede-quotes p:nth-child(1){padding-left:0;}
+.lede-quotes p:nth-child(2){padding-left:26px;color:var(--bottle-deep);}
+.lede-quotes p:nth-child(3){padding-left:52px;color:var(--amber-deep);}
+
+.hero-body{
+  max-width:640px;
+  font-size:15.5px;
+  color:var(--ink-soft);
+}
+.hero-meta{
+  margin-top:34px;
+  display:flex;
+  gap:28px;
+  flex-wrap:wrap;
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  letter-spacing:.06em;
+  color:var(--ink-soft);
+  border-top:1.5px solid var(--line);
+  padding-top:16px;
+  max-width:640px;
+}
+.hero-meta b{color:var(--ink);font-weight:600;}
+
+/* ---------- index / toc ---------- */
+.toc{
+  border-bottom:3px solid var(--line);
+  padding:44px 20px 48px;
+  background:var(--paper-warm);
+}
+.toc-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  margin-bottom:22px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.toc-head h2{
+  font-family:'Shippori Mincho B1',serif;
+  font-size:clamp(22px,3.4vw,32px);
+  margin:0;
+  font-weight:700;
+}
+.toc-head span{
+  font-family:'Oswald',sans-serif;
+  font-size:11px;
+  letter-spacing:.14em;
+  color:var(--ink-soft);
+}
+.toc-note{
+  font-size:13.5px;
+  color:var(--ink-soft);
+  max-width:560px;
+  margin:0 0 26px;
+}
+.toc-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+  gap:0;
+  border-top:1.5px solid var(--line);
+}
+.toc-item{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:15px 6px;
+  border-bottom:1.5px solid var(--line);
+  cursor:pointer;
+  background:none;
+  border-left:none;
+  border-right:none;
+  border-top:none;
+  text-align:left;
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  font-size:14.5px;
+  color:var(--ink);
+  transition:background .15s, color .15s, padding-left .15s;
+}
+.toc-item:hover{background:var(--amber);color:var(--paper);padding-left:16px;}
+.toc-item.active{background:var(--cherry);color:var(--paper);padding-left:16px;}
+.toc-item .num{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  color:var(--amber-deep);
+  min-width:22px;
+}
+.toc-item:hover .num,.toc-item.active .num{color:var(--paper);}
+.toc-clear{
+  margin-top:18px;
+  font-family:'Oswald',sans-serif;
+  font-size:11px;
+  letter-spacing:.1em;
+  background:none;
+  border:1.5px solid var(--line);
+  padding:8px 16px;
+  cursor:pointer;
+  color:var(--ink);
+  display:none;
+}
+.toc-clear.show{display:inline-block;}
+.toc-clear:hover{background:var(--ink);color:var(--paper);}
+
+/* ---------- feature section ---------- */
+.feature{
+  padding:60px 20px 70px;
+  border-bottom:3px solid var(--line);
+}
+.feature.alt{background:var(--card);}
+.feature-head{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  margin-bottom:30px;
+  flex-wrap:wrap;
+}
+.feature-num{
+  font-family:'Shippori Mincho B1',serif;
+  font-weight:800;
+  font-size:clamp(48px,9vw,96px);
+  line-height:.8;
+  color:var(--paper-warm);
+  -webkit-text-stroke:2px var(--ink);
+  flex-shrink:0;
+}
+.feature.alt .feature-num{ color:var(--card); }
+.feature-headtext{flex:1;min-width:240px;}
+.feature-kicker{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  letter-spacing:.2em;
+  color:var(--amber-deep);
+  font-weight:600;
+  margin-bottom:8px;
+}
+.feature-headtext h2{
+  font-family:'Shippori Mincho B1',serif;
+  font-size:clamp(26px,4.2vw,44px);
+  margin:0 0 14px;
+  font-weight:700;
+}
+.feature-headtext p{
+  max-width:600px;
+  color:var(--ink-soft);
+  font-size:15px;
+  margin:0;
+}
+
+.chip-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:26px 0 36px;
+}
+.chip{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  letter-spacing:.05em;
+  padding:8px 15px;
+  border:1.5px solid var(--line);
+  background:var(--paper);
+  cursor:pointer;
+  color:var(--ink);
+  transition:.15s;
+}
+.feature.alt .chip{background:var(--card);}
+.chip:hover{background:var(--bottle);color:var(--paper);border-color:var(--bottle);}
+.chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+
+/* ---------- product grid ---------- */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:var(--card);
+  border:1.5px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  text-decoration:none;
+  color:var(--ink);
+  transition:transform .18s ease, box-shadow .18s ease;
+  position:relative;
+}
+.card:hover{
+  transform:rotate(-.6deg) translateY(-3px);
+  box-shadow:6px 6px 0 var(--ink);
+  z-index:2;
+}
+.card .imgwrap{
+  aspect-ratio:1/1;
+  overflow:hidden;
+  border-bottom:1.5px solid var(--line);
+  background:#fff;
+}
+.card .imgwrap img{width:100%;height:100%;object-fit:contain;object-position:center;padding:10px;}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card .name{
+  font-family:'Shippori Mincho B1',serif;
+  font-weight:700;
+  font-size:15px;
+  line-height:1.5;
+}
+.card .price{
+  font-family:'Oswald',sans-serif;
+  font-size:15px;
+  color:var(--amber-deep);
+  font-weight:600;
+}
+.card .meta-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-top:auto;
+}
+.tag{
+  font-family:'Oswald',sans-serif;
+  font-size:9.5px;
+  letter-spacing:.04em;
+  padding:3px 7px;
+  border:1px solid var(--ink-soft);
+  color:var(--ink-soft);
+}
+.tag.variant{border-color:var(--cherry);color:var(--cherry);}
+.card .arrow{
+  position:absolute;
+  top:10px;
+  right:10px;
+  width:26px;height:26px;
+  background:var(--paper);
+  border:1.5px solid var(--line);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;
+}
+
+/* note card - editorial aside inside grid */
+.note-card{
+  grid-column:span 2;
+  border:1.5px dashed var(--cherry);
+  background:transparent;
+  display:flex;
+  align-items:center;
+  padding:20px;
+}
+.note-card p{
+  font-family:'Shippori Mincho B1',serif;
+  font-size:clamp(14px,2vw,17px);
+  font-weight:600;
+  color:var(--cherry);
+  margin:0;
+  line-height:1.6;
+}
+@media (max-width:520px){ .note-card{grid-column:span 1;} }
+
+.empty-msg{
+  grid-column:1/-1;
+  text-align:center;
+  padding:50px 20px;
+  color:var(--ink-soft);
+  font-family:'Oswald',sans-serif;
+  font-size:13px;
+  letter-spacing:.06em;
+}
+
+/* ---------- footer ---------- */
+footer{
+  padding:40px 20px 90px;
+  background:var(--ink);
+  color:var(--paper);
+}
+footer .wrap{display:flex;flex-direction:column;gap:14px;}
+footer .shopname{
+  font-family:'Shippori Mincho B1',serif;
+  font-size:20px;
+  font-weight:700;
+}
+footer p{font-size:12.5px;color:#C9BFAE;max-width:640px;line-height:1.8;margin:0;}
+footer a.shoplink{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;
+  letter-spacing:.08em;
+  color:var(--paper);
+  border:1.5px solid var(--paper);
+  padding:9px 18px;
+  display:inline-block;
+  width:fit-content;
+  text-decoration:none;
+  margin-top:6px;
+  transition:.15s;
+}
+footer a.shoplink:hover{background:var(--paper);color:var(--ink);}
+
+/* ---------- mobile sticky cta ---------- */
+.sp-cta{
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:var(--cherry);
+  color:var(--paper);
+  text-align:center;
+  padding:13px 16px;
+  font-family:'Oswald',sans-serif;
+  font-size:13px;
+  letter-spacing:.06em;
+  z-index:60;
+  text-decoration:none;
+  display:none;
+  border-top:2px solid var(--ink);
+}
+@media (max-width:760px){ .sp-cta{display:block;} body{padding-bottom:54px;} }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <span class="shop">DREAMCRAFT &amp; BIGBOSS</span>
+  <span class="issue">NAIRE GIFT ISSUE — VOL. 01</span>
+</div>
+
+<header class="hero">
+  <div class="wrap" style="position:relative;">
+    <div class="hero-stamp">SINCE<br>THE FIRST<br>NAME<br>TAG</div>
+    <p class="hero-kicker">PERSONALIZED GIFT CATALOGUE — SAKE &amp; SMALL GOODS</p>
+    <h1>贈りものに、<br>名前を<span class="accent">ひとつ</span>。</h1>
+    <div class="lede-quotes">
+      <p>「何を贈ろう？」</p>
+      <p>「この人には、これが似合う気がする。」</p>
+      <p>「名前が入ると、ちょっとだけ特別になる。」</p>
+    </div>
+    <div class="hero-body">
+      <p>誕生日に、還暦に、退職の日に。父の日、母の日、結婚のお祝いに。開店の日にも、お世話になった人にも、推しや仲間へのプレゼントにも。名前をひとつ添えるだけで、贈りものは少しだけ特別になる。ドリームクラフト＆ビッグボスの名入れギフトを、お酒好きの目線で選び直しました。</p>
+    </div>
+    <div class="hero-meta">
+      <div><b id="metaCount">66</b> ITEMS CURATED</div>
+      <div>FEATURE 01 — <b>お酒</b></div>
+      <div>FEATURE 02 — <b>名入れ雑貨</b></div>
+    </div>
+  </div>
+</header>
+
+<section class="toc">
+  <div class="wrap">
+    <div class="toc-head">
+      <h2>贈る日から、選ぶ。</h2>
+      <span>SELECT AN OCCASION</span>
+    </div>
+    <p class="toc-note">気になる項目をタップすると、下のカタログが贈りたいシーンだけに絞り込まれます。もう一度タップすると解除できます。</p>
+    <div class="toc-grid" id="occasionToc"></div>
+    <button class="toc-clear" id="clearOccasion">絞り込みを解除する</button>
+  </div>
+</section>
+
+<!-- ===== FEATURE 01: SAKE ===== -->
+<section class="feature" id="sake">
+  <div class="wrap">
+    <div class="feature-head">
+      <div class="feature-num">01</div>
+      <div class="feature-headtext">
+        <div class="feature-kicker">FEATURE 01 — SAKE, ENGRAVED</div>
+        <h2>お酒に、名前を彫る。</h2>
+        <p>ウイスキーからワイン、焼酎、リキュールまで。ラベルに、ボトルに、名前や記念のメッセージを刻んで贈る、名入れ酒のコレクション。表彰状や指名手配書、キラキラホログラムまで、ラベルのデザインだけでも十分に遊べます。</p>
+      </div>
+    </div>
+    <div class="chip-row" id="sakeTypeChips"></div>
+    <div class="grid" id="sakeGrid"></div>
+  </div>
+</section>
+
+<!-- ===== FEATURE 02: ZAKKA ===== -->
+<section class="feature alt" id="zakka">
+  <div class="wrap">
+    <div class="feature-head">
+      <div class="feature-num">02</div>
+      <div class="feature-headtext">
+        <div class="feature-kicker">FEATURE 02 — SMALL GOODS, PERSONAL</div>
+        <h2>小さなギフトにも、名前を。</h2>
+        <p>キーホルダーから文房具、バスグッズまで。お酒と組み合わせても、単体で贈っても様になる、名入れの小物たち。車好き、虫好き、星座好き——贈る相手の「好き」から選ぶのも一興です。</p>
+      </div>
+    </div>
+    <div class="chip-row" id="zakkaTypeChips"></div>
+    <div class="grid" id="zakkaGrid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="shopname">DREAMCRAFT &amp; BIGBOSS</div>
+    <p>本特集は、楽天市場「ドリームクラフト＆ビッグボス」の名入れギフト（お酒・雑貨カテゴリー）掲載商品をもとに構成しています。価格・仕様・在庫状況は変動する場合がありますので、最新情報は各商品ページにてご確認ください。掲載価格は取得時点の税込参考価格です。</p>
+    <a class="shoplink" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener">ショップトップページへ →</a>
+  </div>
+</footer>
+
+<a class="sp-cta" href="#toc-top" id="spCta">気になるシーンから探す ↑</a>
+
+<script id="catalog-data" type="application/json">
+__CATALOG_JSON__
+</script>
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('catalog-data').textContent);
+  var sake = DATA.filter(function(p){return p.src==='sake';});
+  var zakka = DATA.filter(function(p){return p.src==='zakka';});
+
+  document.getElementById('metaCount').textContent = DATA.length;
+
+  /* ---------------- occasion facet (global) ---------------- */
+  var OCCASIONS = [
+    {label:'誕生日', keys:['誕生日']},
+    {label:'還暦・古希の長寿祝い', keys:['還暦祝い','古希祝い']},
+    {label:'父の日', keys:['父の日']},
+    {label:'母の日', keys:['母の日']},
+    {label:'退職祝い', keys:['退職祝い']},
+    {label:'開店・昇進祝い', keys:['開店・昇進祝い']},
+    {label:'結婚祝い', keys:['結婚祝い']},
+    {label:'記念日・記念品', keys:['記念日']},
+    {label:'出産・内祝い', keys:['出産・内祝い']},
+    {label:'敬老の日', keys:['敬老の日']},
+    {label:'バレンタイン・ホワイトデー', keys:['バレンタイン・ホワイトデー']}
+  ];
+  var activeOccasion = null;
+
+  var tocEl = document.getElementById('occasionToc');
+  OCCASIONS.forEach(function(o,i){
+    var b = document.createElement('button');
+    b.className='toc-item';
+    b.innerHTML = '<span class="num">'+String(i+1).padStart(2,'0')+'</span><span>'+o.label+'</span>';
+    b.addEventListener('click', function(){
+      if(activeOccasion===o){ activeOccasion=null; } else { activeOccasion=o; }
+      renderTocState();
+      applyFilters();
+      if(activeOccasion){
+        document.getElementById('sake').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+    tocEl.appendChild(b);
+  });
+  function renderTocState(){
+    Array.from(tocEl.children).forEach(function(el,i){
+      el.classList.toggle('active', OCCASIONS[i]===activeOccasion);
+    });
+    document.getElementById('clearOccasion').classList.toggle('show', !!activeOccasion);
+  }
+  document.getElementById('clearOccasion').addEventListener('click', function(){
+    activeOccasion=null; renderTocState(); applyFilters();
+  });
+
+  /* ---------------- sake type facet (local) ---------------- */
+  var sakeTypes = ['ウイスキー','焼酎','日本酒','ワイン','シャンパン・スパークリング','リキュール・スピリッツ','その他の酒'];
+  var activeSakeType = null;
+  var sakeChipEl = document.getElementById('sakeTypeChips');
+  buildChip(sakeChipEl, '全て見る', null, function(v){activeSakeType=v; applyFilters();}, true);
+  sakeTypes.forEach(function(t){
+    buildChip(sakeChipEl, t, t, function(v){
+      activeSakeType = (activeSakeType===v) ? null : v;
+      refreshChipActive(sakeChipEl, activeSakeType);
+      applyFilters();
+    });
+  });
+
+  /* ---------------- zakka type facet (local) ---------------- */
+  var zakkaTypes = ['キーホルダー','グラス・タンブラー・マグ','インテリア雑貨(ペーパーウェイト・コースター)','文具・ステーショナリー','アウトドア・携帯ボトル','フォトギフト','バス・ボディギフト','ヘアケア'];
+  var zakkaTypeLabels = {
+    'キーホルダー':'キーホルダー',
+    'グラス・タンブラー・マグ':'グラス・タンブラー・マグ',
+    'インテリア雑貨(ペーパーウェイト・コースター)':'インテリア雑貨',
+    '文具・ステーショナリー':'文具',
+    'アウトドア・携帯ボトル':'アウトドア',
+    'フォトギフト':'フォトギフト',
+    'バス・ボディギフト':'バス・ボディ',
+    'ヘアケア':'ヘアケア'
+  };
+  var activeZakkaType = null;
+  var zakkaChipEl = document.getElementById('zakkaTypeChips');
+  buildChip(zakkaChipEl, '全て見る', null, function(v){activeZakkaType=v; applyFilters();}, true);
+  zakkaTypes.forEach(function(t){
+    buildChip(zakkaChipEl, zakkaTypeLabels[t], t, function(v){
+      activeZakkaType = (activeZakkaType===v) ? null : v;
+      refreshChipActive(zakkaChipEl, activeZakkaType);
+      applyFilters();
+    });
+  });
+
+  function buildChip(container, label, value, onClick, isAll){
+    var c = document.createElement('button');
+    c.className='chip'+(isAll?' active':'');
+    c.textContent=label;
+    c.dataset.value = value===null? '' : value;
+    c.addEventListener('click', function(){
+      if(isAll){
+        Array.from(container.children).forEach(function(ch){ch.classList.remove('active');});
+        c.classList.add('active');
+        onClick(null);
+      } else {
+        onClick(value);
+        if(container===sakeChipEl){ if(activeSakeType===null){ Array.from(container.children).forEach(function(ch,i){ch.classList.toggle('active', i===0);});} }
+        if(container===zakkaChipEl){ if(activeZakkaType===null){ Array.from(container.children).forEach(function(ch,i){ch.classList.toggle('active', i===0);});} }
+      }
+    });
+    container.appendChild(c);
+  }
+  function refreshChipActive(container, activeVal){
+    Array.from(container.children).forEach(function(ch){
+      var v = ch.dataset.value;
+      var isAllBtn = v==='';
+      ch.classList.toggle('active', activeVal===null ? isAllBtn : v===activeVal);
+    });
+  }
+
+  /* ---------------- card rendering ---------------- */
+  var TYPE_LABEL = {bottle:'ボトルに名入れ',label:'ラベルに名入れ',glass:'グラス・酒器付き',keyholder:'キーホルダー・小物',other:'名入れ雑貨'};
+
+  function cardHTML(p){
+    var tags = '';
+    if(p.volume){ tags += '<span class="tag">'+p.volume+'</span>'; }
+    if(p.variantCount>1){ tags += '<span class="tag variant">デザイン'+p.variantCount+'種</span>'; }
+    (p.addons||[]).forEach(function(a){ tags += '<span class="tag">'+a+'</span>'; });
+    return '<a class="card" href="'+p.url+'" target="_blank" rel="noopener" '+
+      'data-occasions="'+ (p.occasions||[]).join('|') +'" '+
+      'data-saketype="'+ (p.sakeTypes||[]).join('|') +'" '+
+      'data-zakkatype="'+ (p.zakkaTypes||[]).join('|') +'">'+
+      '<div class="imgwrap"><img src="'+p.img+'" alt="'+escapeHtml(p.name)+'" loading="lazy"></div>'+
+      '<div class="body">'+
+        '<div class="name">'+escapeHtml(p.name)+'</div>'+
+        '<div class="price">'+p.priceLabel+'</div>'+
+        '<div class="meta-row">'+tags+'</div>'+
+      '</div>'+
+      '<div class="arrow">→</div>'+
+      '</a>';
+  }
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  var NOTES_SAKE = [
+    {after:1, text:'名前を彫っても、味は変わらない。それでも、少しだけ特別な酔い心地になる。'},
+    {after:14, text:'表彰状、感謝状、指名手配書。ラベルのデザインだけで、贈る理由は何通りにも増える。'}
+  ];
+  var NOTES_ZAKKA = [
+    {after:9, text:'本物そっくりナンバープレートに、本物の名前を刻む。少しシュールで、本人はいちばん喜ぶ。'},
+    {after:20, text:'甲虫にも、蝶にも、名前をつけてみる。理由はなくていい。'}
+  ];
+
+  function renderGrid(containerId, items, notes){
+    var el = document.getElementById(containerId);
+    el.innerHTML='';
+    if(items.length===0){
+      el.innerHTML = '<div class="empty-msg">この条件に合う商品は見つかりませんでした。絞り込みを変えてみてください。</div>';
+      return;
+    }
+    items.forEach(function(p, idx){
+      el.insertAdjacentHTML('beforeend', cardHTML(p));
+    });
+    // insert notes at fixed positions (only when unfiltered-ish length allows)
+    notes.forEach(function(n){
+      if(items.length > n.after){
+        var noteEl = document.createElement('div');
+        noteEl.className='note-card';
+        noteEl.innerHTML='<p>'+n.text+'</p>';
+        var children = el.children;
+        if(children[n.after]) el.insertBefore(noteEl, children[n.after]);
+      }
+    });
+  }
+
+  function matchOccasion(list){
+    if(!activeOccasion) return true;
+    return activeOccasion.keys.some(function(k){ return list.indexOf(k) > -1; });
+  }
+
+  function applyFilters(){
+    var sakeFiltered = sake.filter(function(p){
+      if(!matchOccasion(p.occasions||[])) return false;
+      if(activeSakeType && (p.sakeTypes||[]).indexOf(activeSakeType)===-1) return false;
+      return true;
+    });
+    var zakkaFiltered = zakka.filter(function(p){
+      if(!matchOccasion(p.occasions||[])) return false;
+      if(activeZakkaType && (p.zakkaTypes||[]).indexOf(activeZakkaType)===-1) return false;
+      return true;
+    });
+    renderGrid('sakeGrid', sakeFiltered, NOTES_SAKE);
+    renderGrid('zakkaGrid', zakkaFiltered, NOTES_ZAKKA);
+  }
+
+  renderTocState();
+  applyFilters();
+})();
+</script>
+</body>
+</html>
